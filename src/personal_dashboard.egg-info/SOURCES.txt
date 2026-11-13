@@ -1,0 +1,9 @@
+pyproject.toml
+src/personal_dashboard/__init__.py
+src/personal_dashboard/config.py
+src/personal_dashboard.egg-info/PKG-INFO
+src/personal_dashboard.egg-info/SOURCES.txt
+src/personal_dashboard.egg-info/dependency_links.txt
+src/personal_dashboard.egg-info/requires.txt
+src/personal_dashboard.egg-info/top_level.txt
+tests/test_config.py

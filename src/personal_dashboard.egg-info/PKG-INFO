@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: personal-dashboard
+Version: 0.1.0
+Summary: Personal Windows desktop workspace built with Python and PySide6.
+Requires-Python: >=3.11
+Requires-Dist: PySide6
+Requires-Dist: tzdata
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-qt; extra == "dev"

@@ -1,0 +1,96 @@
+/* Personal Dashboard — calm, high-contrast personal desktop stylesheet */
+
+QMainWindow, QWidget#CentralRoot {
+    background-color: #f4f6f8;
+    color: #1c2430;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 10pt;
+}
+
+QFrame#NavSidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #d8e0e8;
+}
+
+QLabel#AppTitleLabel {
+    color: #132030;
+    font-size: 13pt;
+    font-weight: 600;
+    padding: 4px 2px;
+}
+
+QLabel#AppSubtitleLabel {
+    color: #526173;
+    font-size: 9pt;
+    padding: 0px 2px 8px 2px;
+}
+
+QPushButton.NavButton {
+    text-align: left;
+    padding: 9px 12px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: #1c2430;
+    font-weight: 500;
+}
+
+QPushButton.NavButton:hover:!disabled {
+    background-color: #ebf1f6;
+}
+
+QPushButton.NavButton:checked {
+    background-color: #dce9f5;
+    border: 1px solid #8eb4d9;
+    color: #0f2c4c;
+    font-weight: 600;
+}
+
+QPushButton.NavButton:disabled {
+    color: #7c8999;
+    background-color: transparent;
+}
+
+QPushButton.NavButton:focus,
+QScrollArea:focus {
+    border: 2px solid #2b6cb0;
+}
+
+QScrollArea#PageScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+QWidget#PageHost {
+    background-color: transparent;
+}
+
+QFrame.SurfaceCard {
+    background-color: #ffffff;
+    border: 1px solid #d8e0e8;
+    border-radius: 8px;
+}
+
+QLabel#PageHeadingLabel {
+    color: #132030;
+    font-size: 15pt;
+    font-weight: 600;
+}
+
+QLabel#SectionHeadingLabel {
+    color: #1c2430;
+    font-size: 11pt;
+    font-weight: 600;
+}
+
+QLabel#MutedBodyLabel {
+    color: #4a5868;
+    font-size: 10pt;
+}
+
+QStatusBar {
+    background-color: #ffffff;
+    border-top: 1px solid #d8e0e8;
+    color: #4a5868;
+    font-size: 9pt;
+}

@@ -1,0 +1,6 @@
+PySide6
+tzdata
+
+[dev]
+pytest
+pytest-qt
